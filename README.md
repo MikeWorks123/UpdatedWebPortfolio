@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Power Platform Consultant Portfolio
 
 A responsive, one-page consulting portfolio built with Next.js, TypeScript, and Tailwind CSS. It presents end-to-end Power Platform delivery, selected business systems, services, process, technology stack, and a slide-over contact form.
@@ -43,3 +44,6 @@ Push the project to GitHub, import it into Vercel, and configure the same enviro
 - Replace demonstration dashboard visuals with sanitized project screenshots when available.
 - Add a verified custom domain and contact email.
 - Add measurable outcomes only when supported by evidence.
+=======
+# UpdatedWebPortfolio
+>>>>>>> 3c24babd93e270fe0ac47201961928389cb3adb4
